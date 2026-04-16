@@ -1,0 +1,26 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.search-bar {
+  width: 450px;
+  padding: 5px;
+}
+.suggestion-container {
+  width: 450px;
+  margin: auto;
+  border: 1px solid #000000;
+  padding: 5px;
+  text-align: left;
+  /* min-height: 30px;
+  height: auto; */
+  max-height: 400px;
+  overflow-y: auto;
+}
+.result {
+  display: block;
+  padding: 5px;
+}
+.result:hover {
+  background-color: #20212419;
+}
